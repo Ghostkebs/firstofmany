@@ -1,0 +1,153 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Times New Roman";
+}
+
+body{
+    background-color:rgb(33, 59, 59);
+}
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width: 100%;
+    padding:25px 9%;
+    background-color: rgb(8, 132, 214);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:100;
+}
+
+.navbar .logo{
+    font-size:40px;
+    font-weight:20px;
+    color:white;
+    text-decoration:none;
+    margin-right:auto;
+    
+}
+
+.navbar ul{
+    display:flex;
+
+}
+.navbar ul li{
+    list-style:none;
+    margin-left:30px;
+}
+.navbar ul li a{
+    text-decoration:none;
+    padding:25px 5px;
+    transition:.5s;
+    color:white;
+}
+
+.navbar ul li :hover,
+.navbar ul li :active {
+    color:green;
+}
+
+.home{
+   display:flex ;
+   align-items:center;
+   height:100vh;
+   padding:60px 9% 0;
+   color: white;
+
+}
+.home-info h1{
+    font-size:50px;
+
+}
+.home-info h2{
+    font-size:35px;
+    margin-top:-10px;
+}
+.home-info h2 span{
+    display:inline-block;
+    color:transparent;
+    -webkit-text-stroke: .7px green;
+    animation:display-text 16s linear infinite;
+    animation-delay: calc(-4s *var(--i));
+
+}
+@keyframes display-text{
+    25%,
+    100%{
+        display:none;
+    }
+}
+
+.home-info h2 span::before{
+    content:attr(data-text);
+    position:absolute;
+    width:0;
+    border-right: 2px solid green;
+    color:green;
+    white-space:nowrap;
+    overflow:hidden;
+    animation: fill-text 16s linear infinite;
+
+}
+
+@keyframes fill-text{
+    10%,
+    100%{
+        width:0;
+    }
+    70%,
+    90%{
+        width:100%;
+    }
+}
+.home-info p{
+    font-size:20px;
+    margin:10px 0 25px;
+}
+
+.btn {
+    text-decoration:none;
+    padding:10px 30px;
+    border:2px solid green;
+    background: green;
+    color: rgb(26, 16, 16);
+    font-size: 20px;
+    border-radius:40px;
+    font-weight:bold;
+}
+.btn-sci .btn:hover{
+    color:rgb(26,16,16);
+    background: green;
+    box-shadow:0 0 10px green;
+    transition:0.5s;
+
+}
+
+.home-info .img-box{
+    width: 32vw;
+    height: 32vw;
+    border-radius:50%;
+    background:red;
+    padding:8px;
+
+}
+.home-info .img-box.img-item{
+    position:relative;
+    background:green;
+    height:100%;
+    width:100%;
+    border-radius:50%;
+    overflow:hidden;
+}
+
+.home-info .img-box.img-item img{
+    position:absolute;
+    top:0;
+    width:32vw;
+    height:32vw;
+    object-fit:cover;
+    border-radius:50%;
+}
